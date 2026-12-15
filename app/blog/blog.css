@@ -1,0 +1,77 @@
+.blog-shell {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 48px 22px 90px;
+}
+.blog-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 54px;
+}
+.blog-topbar a {
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.blog-topbar a:hover { color: var(--acid); }
+.blog-brand {
+  font: 700 22px var(--font-syne);
+  letter-spacing: -1px;
+  color: #f5f5ef !important;
+  text-transform: none !important;
+}
+.blog-kicker {
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--acid);
+  margin: 0 0 18px;
+}
+.blog-shell h1 {
+  font: 700 clamp(38px, 6vw, 62px)/1.02 var(--font-syne);
+  letter-spacing: -2px;
+  margin: 0 0 22px;
+}
+.blog-meta { color: var(--muted); font-size: 13px; margin-bottom: 38px; }
+.blog-shell h2 {
+  font: 700 clamp(26px, 3.6vw, 36px)/1.1 var(--font-syne);
+  letter-spacing: -1px;
+  margin: 52px 0 16px;
+}
+.blog-shell p, .blog-shell li {
+  font-size: 17px;
+  line-height: 1.75;
+  color: #cfcfc9;
+}
+.blog-shell p { margin: 0 0 20px; }
+.blog-shell ul { margin: 0 0 20px; padding-left: 22px; }
+.blog-shell li { margin-bottom: 8px; }
+.blog-shell a { color: var(--acid); }
+.blog-lede { font-size: 19px !important; color: #f0efe9 !important; }
+.blog-faq { border-top: 1px solid var(--line); margin-top: 20px; }
+.blog-faq details { border-bottom: 1px solid var(--line); }
+.blog-faq summary {
+  padding: 20px 0;
+  font-weight: 700;
+  font-size: 17px;
+  cursor: pointer;
+  list-style: none;
+  color: #f5f5ef;
+}
+.blog-faq details p { margin: 0 0 20px; font-size: 15px; }
+.blog-card {
+  display: block;
+  border: 1px solid var(--line);
+  padding: 30px;
+  text-decoration: none;
+  margin-top: 30px;
+}
+.blog-card:hover { border-color: var(--acid); }
+.blog-card h2 { margin: 10px 0 12px; }
+.blog-card p { margin: 0; }
+.blog-back { display: inline-block; margin-top: 60px; font-size: 14px; }

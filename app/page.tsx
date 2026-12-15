@@ -130,6 +130,7 @@ function Header({
         </button>
         <a href="#why">Why ScanEvent</a>
         <a href="#host">Host with us</a>
+        <a href="/blog">Blog</a>
         <a href="#about">About</a>
       </nav>
       <button className="header-cta" onClick={onExplore}>
